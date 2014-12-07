@@ -5,7 +5,7 @@
  * [PMD](https://github.com/dlabs/AndroidCheckPlugin/wiki/PMD)
  * [Connected check](https://github.com/dlabs/AndroidCheckPlugin/wiki/Connected-check)
 * Configuration
- * (Amazon S3 bucket)(https://github.com/dlabs/AndroidCheckPlugin/wiki/Amazon-S3-bucket)
+ * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Amazon-S3-bucket)
 * Publish
  * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Publishing-to-Amazon-S3-bucket)
 * [Pushing to remote](https://github.com/dlabs/AndroidCheckPlugin/wiki/Pushing-to-remote)
