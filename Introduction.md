@@ -1,0 +1,1 @@
+Travis Android plugin is a gradle plugin that makes Android integration with Travis CI easy.
