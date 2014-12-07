@@ -1,3 +1,3 @@
 * [Introduction](https://github.com/dlabs/AndroidCheckPlugin/wiki/Introduction)
-* Components
+* Checks
  * [Checkstyle](https://github.com/dlabs/AndroidCheckPlugin/wiki/Checkstyle)
