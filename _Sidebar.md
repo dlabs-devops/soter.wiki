@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/dlabs/AndroidCheckPlugin/wiki)
+* [Home](https://github.com/dlabs/AndroidCheckPlugin/wiki)
 * Checks
  * [Checkstyle](https://github.com/dlabs/AndroidCheckPlugin/wiki/Checkstyle)
  * [Findbugs](https://github.com/dlabs/AndroidCheckPlugin/wiki/Findbugs)
