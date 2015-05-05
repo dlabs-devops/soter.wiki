@@ -9,4 +9,4 @@
 * Publish
  * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Publishing-to-Amazon-S3-bucket)
 * [GIT remote](https://github.com/dlabs/AndroidCheckPlugin/wiki/GIT-remote)
-* [After All](https://github.com/dlabs/AndroidCheckPlugin/wiki/After-all)
+* [TravisCI support](https://github.com/dlabs/AndroidCheckPlugin/wiki/TravisCI-support)
