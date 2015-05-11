@@ -8,3 +8,14 @@ soter {
     }
 }
 ``` 
+
+## Emulator logs
+When running device checks you can also upload emulator/device logs to see what was happening while tests were running.
+
+```groovy
+soter {
+    logs {
+        uploadReports true
+    }
+}
+``` 
