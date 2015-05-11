@@ -18,9 +18,11 @@ soter {
 
 This will add `pmd` to your project. If you want to enable uploading of reports when running `check` task you can do that by setting `uploadReports`to `true` under PMD configuration.
 
+```groovy
 soter {
     pmd {
         enabled true|*false*
         uploadReports true|*false*
     }
 }
+```
