@@ -21,8 +21,8 @@ This will add `pmd` to your project. If you want to enable uploading of reports 
 ```groovy
 soter {
     pmd {
-        enabled true|*false*
-        uploadReports true|*false*
+        enabled true|false
+        uploadReports true|false
     }
 }
 ```
