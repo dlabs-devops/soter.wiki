@@ -4,8 +4,7 @@
  * [Findbugs](https://github.com/dlabs/AndroidCheckPlugin/wiki/Findbugs)
  * [PMD](https://github.com/dlabs/AndroidCheckPlugin/wiki/PMD)
 * Reports
- * [Unit tests]
- * [Integration tests](https://github.com/dlabs/AndroidCheckPlugin/wiki/Connected-check)
+ * [Test reports](https://github.com/dlabs/AndroidCheckPlugin/wiki/Connected-check)
   * [Logs]
 * [Configuration]
  * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Amazon-S3-bucket)
