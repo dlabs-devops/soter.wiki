@@ -4,7 +4,7 @@ With Soter you can easily add [Checkstyle](http://checkstyle.sourceforge.net/) f
 
 ## Example
 
-```xml
+```groovy
 dependencies {
     checkstyleRules file("...")
 }
@@ -20,7 +20,7 @@ This will add `checkstyle` task to your project and will be run as dependency fo
 
 If you want to upload checkstyle reports when running `check` task you have to enable it separately.
 
-```xml
+```groovy
 ...
 soter {
     checkstyle {
