@@ -4,10 +4,12 @@ If you are using Fabric Beta do distribute your beta builds this will help you t
 
 ```groovy
 android {
-    publish { 
+    publish {
+        enabled true
+ 
         fabric {
-            upload branch && branch.startsWith("release")
-            variants "dev", "staging"
+            upload true
+            variants "release", "debug"
         }
     }
 } 
