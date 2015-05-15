@@ -18,7 +18,11 @@ If you are using proguard obfuscation you can also upload `mapping.txt` file alo
 ```groovy
 soter {
     publish {
-        uploadMapping true
+        amazon {
+            ...
+            uploadMapping true
+            ...
+        }
     }
 }
 ```
