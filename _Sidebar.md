@@ -6,7 +6,7 @@
 * Reports
  * [Test reports](https://github.com/blazsolar/soter/wiki/Test-reports)
   * [Logs](https://github.com/blazsolar/soter/wiki/Test-reports#emulator-logs)
-* [Configuration]
+* Configuration
  * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Amazon-S3-bucket)
 * Publish
  * [Fabric Beta](https://github.com/blazsolar/soter/wiki/Fabric-Beta)
