@@ -9,7 +9,7 @@
 * [Configuration]
  * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Amazon-S3-bucket)
 * Publish
- * [Fabric Beta]
+ * [Fabric Beta](https://github.com/blazsolar/soter/wiki/Fabric-Beta)
  * [Amazon S3 bucket](https://github.com/dlabs/AndroidCheckPlugin/wiki/Publishing-to-Amazon-S3-bucket)
   * [Mapping file]()
 * [GIT remote](https://github.com/dlabs/AndroidCheckPlugin/wiki/GIT-remote)
