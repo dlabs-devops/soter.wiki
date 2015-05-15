@@ -5,7 +5,7 @@ To send reports to Amazon S3 bucket you have to configure it. All you have to do
 ```groovy
 soter {
     amazon {
-        enabled System.getenv("TRAVIS") == "true"
+        enabled true
         accessKey amazonAccessKey
         secretKey amazonSecretKey
         bucket "wandera-v4-dev"
