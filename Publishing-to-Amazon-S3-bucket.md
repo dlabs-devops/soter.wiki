@@ -1,4 +1,4 @@
-You can upload built apk to amazon s3 bucket. To do that you just need to enable it and specify which variants you want to upload. You should also configure (Amazon S3 bucket)[https://github.com/blazsolar/soter/wiki/Amazon-S3-bucket] informations otherwise apk won't bee uploaded.
+You can upload built apk to amazon s3 bucket. To do that you just need to enable it and specify which variants you want to upload. You should also configure [Amazon S3 bucket](https://github.com/blazsolar/soter/wiki/Amazon-S3-bucket) informations otherwise apk won't bee uploaded.
 
 ## Example
 ```groovy
