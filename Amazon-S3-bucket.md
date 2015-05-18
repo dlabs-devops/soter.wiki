@@ -8,7 +8,7 @@ soter {
         enabled true
         accessKey amazonAccessKey
         secretKey amazonSecretKey
-        bucket "wandera-v4-dev"
+        bucket "bucket-name"
         path "android/" + System.getenv("TRAVIS_BRANCH") + 
                 "/" + android.defaultConfig.versionName + "/" + new Date().format("yyyy-MM-dd") +
                 "/Build_" + System.getenv("TRAVIS_BUILD_NUMBER") + "_" + gitSha + "/"
