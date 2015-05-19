@@ -12,7 +12,7 @@ soter {
 ```
 
 ## Usage
-To use it you first need to tell plugin weather current job was finished successfully or not, because status will not yet be available through the Travis API. You can do this by calling `thisSuccess` task in `after_success` and `thisFailed` task in `after_failure` state. After that you just need to call `afterAll` task that will determine if current job is lead one and if so it will wait for other jobs to finish. When done `afterAll` will store information about jobs so `complete` task can determine if it should run `success` or `failure` task at the end. Below you can check full implementation. 
+To use it you first need to tell plugin whether current job was finished successfully or not, because status will not yet be available through the Travis API. You can do this by calling `thisSuccess` task in `after_success` and `thisFailed` task in `after_failure` state. After that you just need to call `afterAll` task that will determine if current job is lead one and if so it will wait for other jobs to finish. When done `afterAll` will store information about jobs so `complete` task can determine if it should run `success` or `failure` task at the end. Below you can check full implementation. 
 
 ```yml
 after_success:
