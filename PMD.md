@@ -6,7 +6,7 @@ Soter also adds support for PMD checks. To configure it you just need to add con
 
 ```groovy
 dependencies {
-    pmdRules file(...)
+    pmdRules files(...)
 }
 
 soter {
