@@ -6,7 +6,7 @@ With Soter you can easily add [Checkstyle](http://checkstyle.sourceforge.net/) f
 
 ```groovy
 dependencies {
-    checkstyleRules file("...")
+    checkstyleRules files(...)
 }
 
 soter {
