@@ -6,7 +6,7 @@ With Soter you can easily add findbugs functionality to your android project. Yo
 
 ```groovy
 dependencies {
-    findbugsRules file(...)
+    findbugsRules files(...)
 }
 
 soter {
